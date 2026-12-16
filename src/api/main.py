@@ -69,7 +69,7 @@ async def lifespan(app: FastAPI):
 app = FastAPI(
     title="AI-Tutor API",
     description="""
-    Production-ready RAG-based educational AI system with 4 interaction modes.
+    Question answering over course PDFs, with 4 interaction modes.
     
     ## Features
     - Mark Mode: Get feedback on student answers
@@ -79,7 +79,7 @@ app = FastAPI(
     
     ## Technology Stack
     - Retrieval: Hybrid search (BM25 + semantic embeddings) with RRF fusion
-    - LLM: OpenRouter API with Llama 3.3-8b-instruct
+    - LLM: OpenRouter API (model set by DEFAULT_MODEL)
     - Embeddings: all-MiniLM-L6-v2
     - Backend: FastAPI with Pydantic validation
     """,

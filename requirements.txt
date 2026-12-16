@@ -12,7 +12,8 @@ tiktoken==0.5.2
 
 # Embeddings & Search
 sentence-transformers==2.3.1
-faiss-cpu==1.7.4
+faiss-cpu==1.9.0
+numpy>=2
 rank-bm25==0.2.2
 
 # LLM Integration
@@ -34,3 +35,9 @@ httpx==0.26.0
 
 # Demo Data Generation
 reportlab==4.0.9
+fpdf2
+
+# Web Interfaces
+streamlit
+pandas
+requests

@@ -18,7 +18,7 @@ class LLMClient:
         max_tokens: int = 1000
     ):
         """Initialize LLM client."""
-        self.model = model or os.getenv("DEFAULT_MODEL", "meta-llama/llama-3.3-8b-instruct:free")
+        self.model = model or os.getenv("DEFAULT_MODEL", "meta-llama/llama-3.1-8b-instruct")
         self.temperature = temperature
         self.max_tokens = max_tokens
         
